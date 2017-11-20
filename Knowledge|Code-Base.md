@@ -1,1 +1,1 @@
-# Welcome to the Apify's Knowledge/Code Base wiki!
+Welcome to the Apify's Knowledge/Code Base wiki!
